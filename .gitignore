@@ -1,0 +1,33 @@
+# --- Projeto ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# --- Banco de dados ---
+*.db
+*.sqlite3
+
+# --- Ambiente ---
+.venv/
+venv/
+env/
+
+# --- Variáveis de ambiente ---
+.env
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
